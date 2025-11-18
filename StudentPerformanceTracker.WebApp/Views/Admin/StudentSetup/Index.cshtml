@@ -1,0 +1,139 @@
+@model IEnumerable<dynamic>
+
+@{
+    ViewData["Title"] = "Setup Student Accounts";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <h2>Setup Student Accounts</h2>
+            <p class="text-muted">Set email and password for student accounts to enable login.</p>
+
+            @if (TempData["Success"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    @TempData["Success"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            @if (TempData["Error"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    @TempData["Error"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <div class="card">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Full Name</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var student in Model)
+                                {
+                                    <tr>
+                                        <td>@student.StudentId</td>
+                                        <td>@student.FullName</td>
+                                        <td>
+                                            @if (string.IsNullOrEmpty(student.Email))
+                                            {
+                                                <span class="text-muted">Not set</span>
+                                            }
+                                            else
+                                            {
+                                                @student.Email
+                                            }
+                                        </td>
+                                        <td>
+                                            @if (student.HasPassword)
+                                            {
+                                                <span class="badge bg-success">Password Set</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-warning">No Password</span>
+                                            }
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-sm btn-primary" 
+                                                    data-bs-toggle="modal" 
+                                                    data-bs-target="#setupModal@(student.StudentId)"
+                                                    onclick="setStudentId(@student.StudentId, '@(student.Email ?? "")', '@student.FullName')">
+                                                Setup Account
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <!-- Modal for each student -->
+                                    <div class="modal fade" id="setupModal@(student.StudentId)" tabindex="-1">
+                                        <div class="modal-dialog">
+                                            <div class="modal-content">
+                                                <form asp-action="SetPassword" asp-controller="StudentSetup" asp-area="Admin" method="post">
+                                                    @Html.AntiForgeryToken()
+                                                    <input type="hidden" name="studentId" value="@student.StudentId" />
+                                                    <div class="modal-header">
+                                                        <h5 class="modal-title">Setup Account for @student.FullName</h5>
+                                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                                    </div>
+                                                    <div class="modal-body">
+                                                        <div class="mb-3">
+                                                            <label for="email@(student.StudentId)" class="form-label">Email Address</label>
+                                                            <input type="email" 
+                                                                   class="form-control" 
+                                                                   id="email@(student.StudentId)" 
+                                                                   name="email" 
+                                                                   value="@(student.Email ?? "")" 
+                                                                   required 
+                                                                   placeholder="student@example.com" />
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <label for="password@(student.StudentId)" class="form-label">Password</label>
+                                                            <input type="password" 
+                                                                   class="form-control" 
+                                                                   id="password@(student.StudentId)" 
+                                                                   name="password" 
+                                                                   required 
+                                                                   minlength="6" 
+                                                                   placeholder="Enter password" />
+                                                            <small class="form-text text-muted">Minimum 6 characters</small>
+                                                        </div>
+                                                    </div>
+                                                    <div class="modal-footer">
+                                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                                        <button type="submit" class="btn btn-primary">Save</button>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function setStudentId(id, email, name) {
+            // This function can be used to pre-fill the form if needed
+            console.log('Setting up account for student:', id, name);
+        }
+    </script>
+}
+

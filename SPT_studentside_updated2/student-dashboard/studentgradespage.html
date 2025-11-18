@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Grades</title>
+  <link rel="stylesheet" href="studentgradespage.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-content">
+        <div class="brand">
+          <div class="brand-icon">
+            <!-- ELASI Brand Logo Icon -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="brand-text">ELASI</span>
+        </div>
+      </div>
+    </aside>
+
+    <header class="topbar">
+      <div class="nav-left">
+        <a class="icon-btn back-btn" href="studentdashboard.html" title="Back">
+          <!-- Back Arrow Icon -->
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <div class="nav-chip">
+          <!-- Student Portal Badge Icon -->
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 2L3 7V17L10 12L17 17V7L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Student Portal</span>
+        </div>
+      </div>
+      <div class="nav-right">
+        <button class="icon-btn" title="Notifications">
+          <!-- Notification Bell Icon -->
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 2C8.34315 2 7 3.34315 7 5V7.58579C6.4174 7.79127 5.90963 8.16329 5.53553 8.65685L4.29289 9.89949C3.90237 10.29 3.90237 10.9232 4.29289 11.3137C4.68342 11.7042 5.31658 11.7042 5.70711 11.3137L6.94975 10.0711C7.44331 9.69697 7.81533 9.1892 8.02082 8.6066H11.9792C12.1847 9.1892 12.5567 9.69697 13.0503 10.0711L14.2929 11.3137C14.6834 11.7042 15.3166 11.7042 15.7071 11.3137C16.0976 10.9232 16.0976 10.29 15.7071 9.89949L14.4645 8.65685C14.0904 8.16329 13.5826 7.79127 13 7.58579V5C13 3.34315 11.6569 2 10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 15C8 16.1046 8.89543 17 10 17C11.1046 17 12 16.1046 12 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="avatar profile-toggle" title="Profile Menu" id="profileToggle">
+          <!-- User Profile Avatar Icon -->
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" fill="currentColor"/>
+            <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">My Grades</h1>
+          <p class="hero-sub">View your academic performance and grades</p>
+        </div>
+        <div class="hero-decoration"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Academic Grades</h2>
+          <div class="filter-controls">
+            <select id="termFilter" class="filter-select">
+              <option value="all">All Terms</option>
+              <option value="1st">1st Term</option>
+              <option value="2nd">2nd Term</option>
+              <option value="3rd">3rd Term</option>
+              <option value="4th">4th Term</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grades-container">
+          <div class="grade-card">
+            <div class="grade-header">
+              <div class="subject-info">
+                <h3 class="subject-name">Mathematics</h3>
+                <p class="subject-code">MATH-101</p>
+              </div>
+              <div class="grade-header-right">
+                <div class="grade-badge grade-excellent">
+                  <span class="grade-value">A+</span>
+                </div>
+                <button class="feedback-bubble" title="View Feedback" data-subject="Mathematics" data-feedback="Excellent work throughout the term! Your understanding of mathematical concepts is outstanding. Continue to maintain this level of performance. Your problem-solving skills have improved significantly, and your participation in class discussions has been valuable.">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2H4C2.89543 2 2 2.89543 2 4V14C2 15.1046 2.89543 16 4 16H6L8 18L10 16H16C17.1046 16 18 15.1046 18 14V4C18 2.89543 17.1046 2 16 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M6 7H14M6 10H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="grade-details">
+              <div class="grade-item">
+                <span class="grade-label">Prelim</span>
+                <span class="grade-score">95</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Midterm</span>
+                <span class="grade-score">92</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Semi-Final</span>
+                <span class="grade-score">94</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Final</span>
+                <span class="grade-score">96</span>
+              </div>
+              <div class="grade-item final">
+                <span class="grade-label">Final Grade</span>
+                <span class="grade-score">94.25</span>
+              </div>
+            </div>
+            <div class="grade-footer">
+              <span class="teacher-name">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Prof. Sarah Johnson
+              </span>
+              <span class="term-badge">1st Term</span>
+            </div>
+          </div>
+
+          <div class="grade-card">
+            <div class="grade-header">
+              <div class="subject-info">
+                <h3 class="subject-name">Computer Science</h3>
+                <p class="subject-code">CS-201</p>
+              </div>
+              <div class="grade-header-right">
+                <div class="grade-badge grade-good">
+                  <span class="grade-value">B</span>
+                </div>
+                <button class="feedback-bubble" title="View Feedback" data-subject="Computer Science" data-feedback="Good progress in computer science fundamentals. You demonstrate solid understanding of programming concepts. Consider spending more time on algorithm design and data structures. Your project submissions show creativity, but focus on code optimization and documentation.">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2H4C2.89543 2 2 2.89543 2 4V14C2 15.1046 2.89543 16 4 16H6L8 18L10 16H16C17.1046 16 18 15.1046 18 14V4C18 2.89543 17.1046 2 16 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M6 7H14M6 10H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="grade-details">
+              <div class="grade-item">
+                <span class="grade-label">Prelim</span>
+                <span class="grade-score">85</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Midterm</span>
+                <span class="grade-score">82</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Semi-Final</span>
+                <span class="grade-score">88</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Final</span>
+                <span class="grade-score">86</span>
+              </div>
+              <div class="grade-item final">
+                <span class="grade-label">Final Grade</span>
+                <span class="grade-score">85.25</span>
+              </div>
+            </div>
+            <div class="grade-footer">
+              <span class="teacher-name">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Prof. Michael Chen
+              </span>
+              <span class="term-badge">1st Term</span>
+            </div>
+          </div>
+
+          <div class="grade-card">
+            <div class="grade-header">
+              <div class="subject-info">
+                <h3 class="subject-name">English Literature</h3>
+                <p class="subject-code">ENG-150</p>
+              </div>
+              <div class="grade-header-right">
+                <div class="grade-badge grade-excellent">
+                  <span class="grade-value">A</span>
+                </div>
+                <button class="feedback-bubble" title="View Feedback" data-subject="English Literature" data-feedback="Outstanding performance in English Literature! Your analytical essays demonstrate deep understanding of literary themes and character development. Your writing style is clear and engaging. Continue to explore diverse literary works to broaden your perspective. Excellent participation in class discussions.">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2H4C2.89543 2 2 2.89543 2 4V14C2 15.1046 2.89543 16 4 16H6L8 18L10 16H16C17.1046 16 18 15.1046 18 14V4C18 2.89543 17.1046 2 16 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M6 7H14M6 10H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="grade-details">
+              <div class="grade-item">
+                <span class="grade-label">Prelim</span>
+                <span class="grade-score">90</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Midterm</span>
+                <span class="grade-score">88</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Semi-Final</span>
+                <span class="grade-score">91</span>
+              </div>
+              <div class="grade-item">
+                <span class="grade-label">Final</span>
+                <span class="grade-score">93</span>
+              </div>
+              <div class="grade-item final">
+                <span class="grade-label">Final Grade</span>
+                <span class="grade-score">90.5</span>
+              </div>
+            </div>
+            <div class="grade-footer">
+              <span class="teacher-name">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Prof. Emily Rodriguez
+              </span>
+              <span class="term-badge">1st Term</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Profile Overlay -->
+  <div class="profile-overlay" id="profileOverlay">
+    <div class="overlay-backdrop" id="overlayBackdrop"></div>
+    <div class="profile-dropdown">
+      <div class="dropdown-header">
+        <div class="user-info">
+          <div class="user-avatar">
+            <!-- User Avatar Icon -->
+            <svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" fill="currentColor"/>
+              <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="user-details">
+            <h3>John Doe</h3>
+            <p>john.doe@student.edu</p>
+          </div>
+        </div>
+        <button class="close-btn" id="closeOverlay" aria-label="Close menu">
+          <!-- Close/X Icon -->
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      
+      <nav class="dropdown-nav">
+        <a href="studentdashboard.html" class="nav-item">
+          <!-- Dashboard/Home Icon -->
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 10L9 4L9 9L17 9L17 11L9 11L9 16L3 10Z" fill="currentColor"/>
+          </svg>
+          <span class="nav-text">Dashboard</span>
+        </a>
+        <a href="studentgradespage.html" class="nav-item active">
+          <!-- Grades/Report Card Icon -->
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 4H18V16H2V4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 8H14M6 12H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="nav-text">View Grades</span>
+        </a>
+        <a href="studentprofilepage.html" class="nav-item">
+          <!-- User Profile Icon -->
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 12C5.58172 12 2 14.2386 2 17V20H18V17C18 14.2386 14.4183 12 10 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="nav-text">Profile</span>
+        </a>
+        <a href="../student-report/studentreport.html" class="nav-item">
+          <!-- Document/Report Icon -->
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4H16V16H4V4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 8H12M8 12H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="nav-text">Generate Report</span>
+        </a>
+      </nav>
+      
+      <div class="dropdown-footer">
+        <a href="../student-login/studentlogin.html" class="logout-btn">
+          <!-- Sign Out/Logout Icon -->
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 3H16C17.1046 3 18 3.89543 18 5V15C18 16.1046 17.1046 17 16 17H13M9 14L13 10M13 10L9 6M13 10H2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="nav-text">Sign Out</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feedback Modal -->
+  <div class="feedback-overlay" id="feedbackOverlay">
+    <div class="overlay-backdrop" id="feedbackBackdrop"></div>
+    <div class="feedback-modal">
+      <div class="feedback-header">
+        <div class="feedback-title-wrapper">
+          <div class="feedback-icon">
+            <svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2H4C2.89543 2 2 2.89543 2 4V14C2 15.1046 2.89543 16 4 16H6L8 18L10 16H16C17.1046 16 18 15.1046 18 14V4C18 2.89543 17.1046 2 16 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M6 7H14M6 10H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="feedback-modal-title" id="feedbackSubject">Subject Feedback</h3>
+        </div>
+        <button class="feedback-close-btn" id="feedbackCloseBtn" aria-label="Close feedback">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="feedback-content">
+        <p class="feedback-text" id="feedbackText">Loading feedback...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="studentdashboard.js"></script>
+</body>
+</html>
+

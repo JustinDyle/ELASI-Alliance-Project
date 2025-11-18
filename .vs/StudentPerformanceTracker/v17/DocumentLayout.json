@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ELASI-Alliance Project\\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86E20363-C0CE-45E1-97AF-D61A8F66ED58}|StudentPerformanceTracker.Data\\StudentPerformanceTracker.Data.csproj|c:\\elasi-alliance project\\alliance-group-5-project-student-performance-tracker-calebmaika-admin\\studentperformancetracker.data\\migrations\\20251118044434_addstudentauthenticationfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86E20363-C0CE-45E1-97AF-D61A8F66ED58}|StudentPerformanceTracker.Data\\StudentPerformanceTracker.Data.csproj|solutionrelative:studentperformancetracker.data\\migrations\\20251118044434_addstudentauthenticationfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251118044434_AddStudentAuthenticationFields.cs",
+              "DocumentMoniker": "C:\\ELASI-Alliance Project\\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\\StudentPerformanceTracker.Data\\Migrations\\20251118044434_AddStudentAuthenticationFields.cs",
+              "RelativeDocumentMoniker": "StudentPerformanceTracker.Data\\Migrations\\20251118044434_AddStudentAuthenticationFields.cs",
+              "ToolTip": "C:\\ELASI-Alliance Project\\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\\StudentPerformanceTracker.Data\\Migrations\\20251118044434_AddStudentAuthenticationFields.cs",
+              "RelativeToolTip": "StudentPerformanceTracker.Data\\Migrations\\20251118044434_AddStudentAuthenticationFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T04:44:34.628Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

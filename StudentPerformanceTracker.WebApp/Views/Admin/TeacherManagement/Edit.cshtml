@@ -1,0 +1,611 @@
+@model StudentPerformanceTracker.WebApp.Models.Admin.TeacherViewModel
+
+@{
+    ViewData["Title"] = "Edit Teacher";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<style>
+    /* Modern Multi-Select Dropdown */
+    .custom-multiselect {
+        position: relative;
+    }
+
+    .multiselect-trigger {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.75rem 1rem;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        background: var(--input-bg);
+        cursor: pointer;
+        transition: all 0.2s;
+        min-height: 48px;
+    }
+
+    .multiselect-trigger:hover {
+        border-color: var(--primary);
+    }
+
+    .multiselect-trigger.active {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+    }
+
+    .multiselect-selected {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        flex: 1;
+    }
+
+    .multiselect-placeholder {
+        color: var(--text-muted);
+    }
+
+    .multiselect-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 10px;
+        background: var(--primary);
+        color: white;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .multiselect-badge-remove {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        transition: background 0.2s;
+    }
+
+    .multiselect-badge-remove:hover {
+        background: rgba(255, 255, 255, 0.3);
+    }
+
+    .multiselect-arrow {
+        margin-left: 8px;
+        transition: transform 0.2s;
+    }
+
+    .multiselect-arrow.active {
+        transform: rotate(180deg);
+    }
+
+    .multiselect-dropdown {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin-top: 8px;
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        max-height: 400px;
+        display: none;
+        flex-direction: column;
+    }
+
+    .multiselect-dropdown.active {
+        display: flex;
+    }
+
+    .multiselect-search {
+        padding: 12px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .multiselect-search input {
+        width: 100%;
+        padding: 8px 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        background: var(--input-bg);
+        color: var(--text-primary);
+        font-size: 14px;
+    }
+
+    .multiselect-search input:focus {
+        outline: none;
+        border-color: var(--primary);
+    }
+
+    .multiselect-options {
+        overflow-y: auto;
+        max-height: 300px;
+    }
+
+    .multiselect-option {
+        display: flex;
+        align-items: center;
+        padding: 10px 12px;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+    .multiselect-option:hover {
+        background: var(--light-gray);
+    }
+
+    .multiselect-option.selected {
+        background: rgba(37, 99, 235, 0.1);
+    }
+
+    .multiselect-checkbox {
+        width: 18px;
+        height: 18px;
+        border: 2px solid var(--border-color);
+        border-radius: 4px;
+        margin-right: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+    }
+
+    .multiselect-option.selected .multiselect-checkbox {
+        background: var(--primary);
+        border-color: var(--primary);
+    }
+
+    .multiselect-checkbox i {
+        color: white;
+        font-size: 12px;
+        display: none;
+    }
+
+    .multiselect-option.selected .multiselect-checkbox i {
+        display: block;
+    }
+
+    .multiselect-label {
+        flex: 1;
+        font-size: 14px;
+        color: var(--text-primary);
+    }
+
+    .multiselect-empty {
+        padding: 20px;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 14px;
+    }
+
+    .multiselect-footer {
+        padding: 10px 12px;
+        border-top: 1px solid var(--border-color);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .multiselect-count {
+        font-size: 13px;
+        color: var(--text-muted);
+    }
+
+    .multiselect-clear {
+        color: var(--primary);
+        font-size: 13px;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+    .multiselect-clear:hover {
+        text-decoration: underline;
+    }
+
+    /* Hidden original select */
+    #SelectedSubjectIds {
+        display: none;
+    }
+</style>
+
+<div class="container-fluid">
+    <!-- Page Header -->
+    <div class="mb-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-action="Index">Teachers</a></li>
+                <li class="breadcrumb-item active">Edit Teacher</li>
+            </ol>
+        </nav>
+        <h2 class="mb-1">
+            <i class="fas fa-user-edit text-warning"></i> Edit Teacher
+        </h2>
+        <p class="text-muted">Update teacher information</p>
+    </div>
+
+    <!-- Form Card -->
+    <div class="row">
+        <div class="col-lg-10 col-xl-8">
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+                    <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                        <input type="hidden" asp-for="TeacherId" />
+                        <input type="hidden" asp-for="ProfilePicture" />
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <!-- Current Profile Picture -->
+                        @if (!string.IsNullOrEmpty(Model.ProfilePicture))
+                        {
+                            <div class="mb-4">
+                                <label class="form-label">Current Profile Picture</label>
+                                <div>
+                                    <img src="@Model.ProfilePicture" alt="Current Photo" class="img-thumbnail" style="max-width: 200px;">
+                                </div>
+                            </div>
+                        }
+
+                        <!-- Account Information -->
+                        <h5 class="mb-3 pb-2 border-bottom">
+                            <i class="fas fa-user-circle"></i> Account Information
+                        </h5>
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Username" class="form-label"></label>
+                                <input asp-for="Username" class="form-control">
+                                <span asp-validation-for="Username" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Password" class="form-label"></label>
+                                <div class="input-group">
+                                    <input asp-for="Password" class="form-control" placeholder="Leave blank to keep current password" id="passwordField">
+                                    <button class="btn btn-outline-secondary" type="button" onclick="togglePassword()">
+                                        <i class="fas fa-eye" id="toggleIcon"></i>
+                                    </button>
+                                </div>
+                                <small class="form-text text-muted">Leave blank to keep current password</small>
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Update Profile Picture -->
+                        <div class="mb-4">
+                            <label asp-for="ProfilePictureFile" class="form-label">Update Profile Picture</label>
+                            <input asp-for="ProfilePictureFile" class="form-control" type="file" accept="image/*" onchange="previewImage(this)">
+                            <div class="mt-2">
+                                <img id="imagePreview" class="img-thumbnail" style="max-width: 200px; display: none;">
+                            </div>
+                        </div>
+
+                        <!-- Personal Information -->
+                        <h5 class="mb-3 pb-2 border-bottom">
+                            <i class="fas fa-id-card"></i> Personal Information
+                        </h5>
+                        <div class="row mb-4">
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="FirstName" class="form-label"></label>
+                                <input asp-for="FirstName" class="form-control">
+                                <span asp-validation-for="FirstName" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="MiddleName" class="form-label"></label>
+                                <input asp-for="MiddleName" class="form-control">
+                                <span asp-validation-for="MiddleName" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="LastName" class="form-label"></label>
+                                <input asp-for="LastName" class="form-control">
+                                <span asp-validation-for="LastName" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="DateOfBirth" class="form-label"></label>
+                                <input asp-for="DateOfBirth" class="form-control" type="date" onchange="calculateAge()">
+                                <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Calculated Age</label>
+                                <input type="text" class="form-control" id="ageDisplay" readonly value="@Model.Age years old">
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Address" class="form-label"></label>
+                            <textarea asp-for="Address" class="form-control" rows="3"></textarea>
+                            <span asp-validation-for="Address" class="text-danger"></span>
+                        </div>
+
+                        <!-- Teaching Information -->
+                        @* <h5 class="mb-3 pb-2 border-bottom">
+                            <i class="fas fa-book"></i> Teaching Information
+                        </h5>
+                        <div class="mb-4">
+                            <label class="form-label">Subjects Assigned</label>
+                            
+                            <!-- Custom Multi-Select -->
+                            <div class="custom-multiselect">
+                                <div class="multiselect-trigger" id="multiselectTrigger">
+                                    <div class="multiselect-selected" id="multiselectSelected">
+                                        <span class="multiselect-placeholder">Select subjects...</span>
+                                    </div>
+                                    <i class="fas fa-chevron-down multiselect-arrow" id="multiselectArrow"></i>
+                                </div>
+
+                                <div class="multiselect-dropdown" id="multiselectDropdown">
+                                    <div class="multiselect-search">
+                                        <input type="text" placeholder="Search subjects..." id="multiselectSearch">
+                                    </div>
+                                    <div class="multiselect-options" id="multiselectOptions">
+                                        @if (ViewBag.Subjects != null)
+                                        {
+                                            @foreach (Microsoft.AspNetCore.Mvc.Rendering.SelectListItem subject in ViewBag.Subjects)
+                                            {
+                                                <div class="multiselect-option @(subject.Selected ? "selected" : "")" data-value="@subject.Value" data-text="@subject.Text">
+                                                    <div class="multiselect-checkbox">
+                                                        <i class="fas fa-check"></i>
+                                                    </div>
+                                                    <span class="multiselect-label">@subject.Text</span>
+                                                </div>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <div class="multiselect-empty">No subjects available</div>
+                                        }
+                                    </div>
+                                    <div class="multiselect-footer">
+                                        <span class="multiselect-count" id="multiselectCount">0 selected</span>
+                                        <span class="multiselect-clear" id="multiselectClear">Clear all</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Hidden original select (for form submission) -->
+                            <select name="SelectedSubjectIds" id="SelectedSubjectIds" multiple style="display: none;">
+                                @if (ViewBag.Subjects != null)
+                                {
+                                    @foreach (Microsoft.AspNetCore.Mvc.Rendering.SelectListItem subject in ViewBag.Subjects)
+                                    {
+                                        if (subject.Selected)
+                                        {
+                                            <option value="@subject.Value" selected>@subject.Text</option>
+                                        }
+                                        else
+                                        {
+                                            <option value="@subject.Value">@subject.Text</option>
+                                        }
+                                    }
+                                }
+                            </select>
+                        </div> *@
+
+                        <!-- Status -->
+                        <div class="mb-4">
+                            <div class="form-check form-switch">
+                                <input asp-for="IsActive" class="form-check-input" type="checkbox">
+                                <label asp-for="IsActive" class="form-check-label"></label>
+                            </div>
+                        </div>
+
+                        <!-- Form Actions -->
+                        <div class="d-flex justify-content-end gap-2 pt-3 border-top">
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="fas fa-times"></i> Cancel
+                            </a>
+                            <button type="submit" class="btn btn-warning">
+                                <i class="fas fa-save"></i> Update Teacher
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script>
+        function togglePassword() {
+            const passwordField = document.getElementById('passwordField');
+            const toggleIcon = document.getElementById('toggleIcon');
+            
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordField.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        }
+
+        function previewImage(input) {
+            const preview = document.getElementById('imagePreview');
+            
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function calculateAge() {
+            const dobInput = document.querySelector('input[name="DateOfBirth"]');
+            const ageDisplay = document.getElementById('ageDisplay');
+            
+            if (dobInput.value) {
+                const dob = new Date(dobInput.value);
+                const today = new Date();
+                let age = today.getFullYear() - dob.getFullYear();
+                const monthDiff = today.getMonth() - dob.getMonth();
+                
+                if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dob.getDate())) {
+                    age--;
+                }
+                
+                ageDisplay.value = age + ' years old';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', calculateAge);
+
+        // ==========================================
+        // MODERN MULTI-SELECT FUNCTIONALITY
+        // ==========================================
+        const trigger = document.getElementById('multiselectTrigger');
+        const dropdown = document.getElementById('multiselectDropdown');
+        const arrow = document.getElementById('multiselectArrow');
+        const searchInput = document.getElementById('multiselectSearch');
+        const optionsContainer = document.getElementById('multiselectOptions');
+        const selectedContainer = document.getElementById('multiselectSelected');
+        const countSpan = document.getElementById('multiselectCount');
+        const clearBtn = document.getElementById('multiselectClear');
+        const hiddenSelect = document.getElementById('SelectedSubjectIds');
+
+        let selectedValues = [];
+
+        // Initialize with pre-selected values
+        document.addEventListener('DOMContentLoaded', function() {
+            const preSelectedOptions = optionsContainer.querySelectorAll('.multiselect-option.selected');
+            preSelectedOptions.forEach(option => {
+                const value = option.getAttribute('data-value');
+                const text = option.getAttribute('data-text');
+                selectedValues.push({ value, text });
+            });
+            updateDisplay();
+        });
+
+        // Toggle dropdown
+        trigger.addEventListener('click', function(e) {
+            e.stopPropagation();
+            dropdown.classList.toggle('active');
+            arrow.classList.toggle('active');
+            trigger.classList.toggle('active');
+            if (dropdown.classList.contains('active')) {
+                searchInput.focus();
+            }
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!dropdown.contains(e.target) && !trigger.contains(e.target)) {
+                dropdown.classList.remove('active');
+                arrow.classList.remove('active');
+                trigger.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const options = optionsContainer.querySelectorAll('.multiselect-option');
+            
+            options.forEach(option => {
+                const text = option.getAttribute('data-text').toLowerCase();
+                if (text.includes(searchTerm)) {
+                    option.style.display = 'flex';
+                } else {
+                    option.style.display = 'none';
+                }
+            });
+        });
+
+        // Handle option selection
+        optionsContainer.addEventListener('click', function(e) {
+            const option = e.target.closest('.multiselect-option');
+            if (!option) return;
+
+            const value = option.getAttribute('data-value');
+            const text = option.getAttribute('data-text');
+
+            if (option.classList.contains('selected')) {
+                // Deselect
+                option.classList.remove('selected');
+                selectedValues = selectedValues.filter(v => v.value !== value);
+            } else {
+                // Select
+                option.classList.add('selected');
+                selectedValues.push({ value, text });
+            }
+
+            updateDisplay();
+            updateHiddenSelect();
+        });
+
+        // Clear all selections
+        clearBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            selectedValues = [];
+            const options = optionsContainer.querySelectorAll('.multiselect-option');
+            options.forEach(option => option.classList.remove('selected'));
+            updateDisplay();
+            updateHiddenSelect();
+        });
+
+        // Update display
+        function updateDisplay() {
+            selectedContainer.innerHTML = '';
+            
+            if (selectedValues.length === 0) {
+                selectedContainer.innerHTML = '<span class="multiselect-placeholder">Select subjects...</span>';
+                countSpan.textContent = '0 selected';
+            } else {
+                selectedValues.forEach(item => {
+                    const badge = document.createElement('div');
+                    badge.className = 'multiselect-badge';
+                    badge.innerHTML = `
+                        ${item.text}
+                        <span class="multiselect-badge-remove" data-value="${item.value}">
+                            <i class="fas fa-times"></i>
+                        </span>
+                    `;
+                    
+                    badge.querySelector('.multiselect-badge-remove').addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        removeSelection(item.value);
+                    });
+                    
+                    selectedContainer.appendChild(badge);
+                });
+                
+                countSpan.textContent = `${selectedValues.length} selected`;
+            }
+        }
+
+        // Remove individual selection
+        function removeSelection(value) {
+            selectedValues = selectedValues.filter(v => v.value !== value);
+            const option = optionsContainer.querySelector(`[data-value="${value}"]`);
+            if (option) {
+                option.classList.remove('selected');
+            }
+            updateDisplay();
+            updateHiddenSelect();
+        }
+
+        // Update hidden select for form submission
+        function updateHiddenSelect() {
+            // Clear all selections
+            Array.from(hiddenSelect.options).forEach(option => option.selected = false);
+            
+            // Select the chosen options
+            selectedValues.forEach(item => {
+                const option = hiddenSelect.querySelector(`option[value="${item.value}"]`);
+                if (option) {
+                    option.selected = true;
+                }
+            });
+        }
+    </script>
+}

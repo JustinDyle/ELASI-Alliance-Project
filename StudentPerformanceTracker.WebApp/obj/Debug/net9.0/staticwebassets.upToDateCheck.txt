@@ -1,0 +1,235 @@
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\css\student\studentlogin.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\css\site.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\css\bootstrap.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\css\student\studentdashboard.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\js\site.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\LICENSE.txt
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\favicon.ico
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.min.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\jquery.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\jquery.min.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery\dist\jquery.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation\LICENSE.md
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\css\bootstrap.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\js\student\studentdashboard.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\js\student\studentlogin.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\font-awesome\css\all.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\ELASI-Alliance Project\Alliance-Group-5-Project-Student-Performance-Tracker-calebmaika-admin\StudentPerformanceTracker.WebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\css\site.css
+wwwroot\css\student\studentdashboard.css
+wwwroot\css\student\studentlogin.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\js\student\studentdashboard.js
+wwwroot\js\student\studentlogin.js
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\bootstrap\css\bootstrap.min.css
+wwwroot\lib\bootstrap\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js.map
+wwwroot\lib\font-awesome\css\all.min.css
+wwwroot\lib\font-awesome\webfonts\fa-brands-400.ttf
+wwwroot\lib\font-awesome\webfonts\fa-brands-400.woff2
+wwwroot\lib\font-awesome\webfonts\fa-regular-400.ttf
+wwwroot\lib\font-awesome\webfonts\fa-regular-400.woff2
+wwwroot\lib\font-awesome\webfonts\fa-solid-900.ttf
+wwwroot\lib\font-awesome\webfonts\fa-solid-900.woff2
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\jquery.min.js
+wwwroot\lib\jquery\jquery.min.map
+wwwroot\uploads\students\0234aa8a-1f10-41fd-b4ae-4320c2cad089_toxtricity-amped.png
+wwwroot\uploads\students\111e917d-59f4-492f-aecc-8b9800f8cb21_hoopa-confined.png
+wwwroot\uploads\students\1ce03d2b-7fa0-4940-aa13-e5c9cebe8e57_charmander.png
+wwwroot\uploads\students\1d86cbee-4b2f-4f6e-b6bb-7b3913f03c1d_dragonite.png
+wwwroot\uploads\students\1f74f9ea-4888-450e-b4ad-0bcddf180a2c_marshadow.png
+wwwroot\uploads\students\212cce06-6eee-43a8-a040-3dbfa49ef018_eternatus.png
+wwwroot\uploads\students\21693477-c631-4803-b0b8-8b0697223bf0_rillaboom.png
+wwwroot\uploads\students\217f8201-8562-490c-a319-845969363858_centiskorch.png
+wwwroot\uploads\students\2677c28e-7072-4199-aff3-44da0d990f0d_pidgeot.png
+wwwroot\uploads\students\26fb5f63-e507-42e2-955e-2c3a9178a8c7_espeon.png
+wwwroot\uploads\students\2a90e875-b902-4026-b16a-c993bc07d5d6_bulbasaur.png
+wwwroot\uploads\students\2aeea68d-e1bd-4062-a944-dd8a533c61bb_xerneas.png
+wwwroot\uploads\students\2bc79beb-981e-4b01-8723-76ebfcca04b6_totodile.png
+wwwroot\uploads\students\2fc0c7f5-31d4-4395-9e24-21787deaa9e0_zacian-crowned.png
+wwwroot\uploads\students\2fe07b6b-240f-4272-8e7a-f1a145439a03_hydreigon.png
+wwwroot\uploads\students\33db2df9-2ae1-4830-bd6c-bae60ad8b0c0_cinderace.png
+wwwroot\uploads\students\3598f6de-55fc-42b9-a86b-6102f04d8fda_snorlax.png
+wwwroot\uploads\students\36d70ad7-c5f5-4224-9f85-94178d42a70a_lugia.png
+wwwroot\uploads\students\3a95adee-ae57-47e1-b7ee-09a81336c791_mew.png
+wwwroot\uploads\students\3cc8d684-dc31-4fa9-bdd3-1018f72e83ca_sceptile.png
+wwwroot\uploads\students\3edf869b-4665-45d7-ac6c-a8b69b668afc_flygon.png
+wwwroot\uploads\students\4053070f-ce94-4269-9b49-d9a3b4f58cf8_incineroar.png
+wwwroot\uploads\students\473a8f81-5433-4bf5-823d-e0b1b80ef4ee_grapploct.png
+wwwroot\uploads\students\47fc5e2a-1969-42c6-bc82-f69e181668b1_squirtle.png
+wwwroot\uploads\students\4c6f5989-3b7f-4e48-a1ed-b6d034fe390b_ho-oh.png
+wwwroot\uploads\students\4f5e30bd-820c-46cb-8b6a-010b92308652_lunala.png
+wwwroot\uploads\students\633d88ab-259f-43a5-ba46-36bb2ae82048_umbreon.png
+wwwroot\uploads\students\638f1e99-542f-4ca8-9746-8299b49ecc10_mega lucario.png
+wwwroot\uploads\students\676a83c5-d3e8-471e-8fc9-1eb15c7b2474_mudkip.png
+wwwroot\uploads\students\6a61241e-0cd0-4359-9a9f-8fa8386bac9f_gardevoir.png
+wwwroot\uploads\students\7834cad6-8fe3-405c-9ec9-4bbbbecb5a10_mewtwo.png
+wwwroot\uploads\students\7be1abf3-0fcd-4791-91ca-1fa93ccfc570_cyndaquil.png
+wwwroot\uploads\students\86887b88-2157-4654-9e3a-53f96996d8f9_blaziken.png
+wwwroot\uploads\students\88c04a46-b7ea-4764-a190-741800992912_solgaleo.png
+wwwroot\uploads\students\8e5a02df-40f2-4589-b6d0-0e68ee2090c4_lucario.png
+wwwroot\uploads\students\9b362175-a038-4814-a44f-b8d7ba7abb7b_zeraora.png
+wwwroot\uploads\students\9eef8fbb-642c-45ef-9124-ae3c92349b2a_darkrai.png
+wwwroot\uploads\students\a12e35db-5174-4439-8bfb-bb2badc96fdc_absol.png
+wwwroot\uploads\students\a9ff29e2-efba-4a4d-8280-f3d46a113a08_zamazenta-crowned.png
+wwwroot\uploads\students\aa525393-fa17-4253-bf5d-90b8d0bd6403_falinks.png
+wwwroot\uploads\students\ac51bb41-8de3-4c2c-8282-c61504e3a633_gengar.png
+wwwroot\uploads\students\ae39fb95-1345-42d3-93b4-1fc6c04c2cbb_greninja.png
+wwwroot\uploads\students\aec266a6-c5c1-4057-98cc-4e26e53f224c_duraludon.png
+wwwroot\uploads\students\affef0ab-30ad-4b54-9a17-c79ec79b5a18_pikachu-original-cap.png
+wwwroot\uploads\students\b06a22f2-537c-41df-bc92-8d8ba0850241_zekrom.png
+wwwroot\uploads\students\b0add460-5beb-4980-99f4-ec363ec6f8f8_greninja-ash.png
+wwwroot\uploads\students\b7426278-0eb3-44c6-983a-95343cfcabee_yveltal.png
+wwwroot\uploads\students\ba8a729c-2b22-46f3-b7e1-9be6eca235dd_rayquaza.png
+wwwroot\uploads\students\c079299d-58a7-422e-a22d-db56e4c33a38_oshawott.png
+wwwroot\uploads\students\c0a84448-bc21-4d46-85ad-cfcc1be7e8dd_shiny lucario.png
+wwwroot\uploads\students\c0c654d7-ab5e-46dd-a141-51c29abf50fe_dragapult.png
+wwwroot\uploads\students\c0d3a526-7b4a-49f7-9f94-022d44387038_reshiram.png
+wwwroot\uploads\students\c29df5a7-c7d0-456c-82d1-1e70aadaa8af_vikavolt.png
+wwwroot\uploads\students\c39f1021-5d6c-436e-b7df-c557c128ea32_delphox.png
+wwwroot\uploads\students\c9b18ea8-6d2a-465c-b7c1-1648e3d132a7_chesnaught.png
+wwwroot\uploads\students\ca3f5065-21c0-4617-8a7f-e7f034876cc1_arceus-normal.png
+wwwroot\uploads\students\d0594df1-4ca1-4bff-a70c-1d0c7e9e61f9_treecko.png
+wwwroot\uploads\students\d1cb866f-b8db-4d9b-9bae-9e0f6db55d17_talonflame.png
+wwwroot\uploads\students\d9d677a3-b0b7-4330-b0ac-34b5481b6fa8_haxorus.png
+wwwroot\uploads\students\db2f48bf-5645-4c0b-bfb3-8a2fb89fb69b_decidueye.png
+wwwroot\uploads\students\dba4d583-6e6f-4092-8a08-fd4dbb99f9e2_heracross.png
+wwwroot\uploads\students\dc5aad8f-cb33-4064-8c89-7d5116b3d5ad_kyogre.png
+wwwroot\uploads\students\e05e131c-2c00-4bfa-baa1-ed0b147f02ef_zygarde-complete.png
+wwwroot\uploads\students\e1e72ae6-9c9d-41ca-bd1d-25b9940faefd_celebi.png
+wwwroot\uploads\students\e9102682-d7b3-483b-a1e4-48cf1697804d_inteleon.png
+wwwroot\uploads\students\ea547a07-2e13-4f84-9c8c-e913bc68b672_dracovish.png
+wwwroot\uploads\students\ee06dc1c-9da4-4c39-a225-5c896481666d_metagross.png
+wwwroot\uploads\students\f1e440f2-7cda-4b8a-afcc-fc2e6abb7546_chimchar.png
+wwwroot\uploads\students\f6cc6030-a4b4-43c3-9b3a-0d477e54866a_groudon.png
+wwwroot\uploads\students\f82c9a1a-35aa-4f7f-9a8d-b4e71bc0a716_chikorita.png
+wwwroot\uploads\students\fc1ec56f-0bcc-4d1a-8a3a-665edb107500_victini (1).png
+wwwroot\uploads\students\fcfbf2b5-162c-4cd8-9d75-4542b8130033_garchomp.png
+wwwroot\uploads\teachers\4332380b-2e7f-4cab-9026-cc03b556a56e_upscalemedia-transformed.jpeg
+wwwroot\uploads\teachers\aeefc692-a3b8-4db9-9028-af8d480b9391_images.jpg
+wwwroot\uploads\teachers\c4d7195e-e638-4f5d-92fc-5fdf2221569c_moon knight.jpg
+wwwroot\uploads\teachers\c521d4d9-260f-4969-8cf1-82761ff307cc_annatar-lord-of-gifts-v0-v10lng4utlmd1.webp
+wwwroot\uploads\teachers\e36be2c0-417b-441b-aaa8-bd84599aace3_morgoth.jpg
+wwwroot\uploads\teachers\fd23a385-1082-4116-85e0-fb1a70af915c_9644e2545f2519bb0c1e83ff72fdafb7.jpg
